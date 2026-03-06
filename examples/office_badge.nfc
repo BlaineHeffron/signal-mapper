@@ -1,0 +1,7 @@
+Filetype: Flipper NFC device
+Version: 4
+Device type: NTAG215
+UID: 04 A1 B2 C3 D4 E5 F6
+ATQA: 00 44
+SAK: 00
+Data format version: 2

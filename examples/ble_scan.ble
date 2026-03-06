@@ -1,0 +1,5 @@
+# BLE scan log — Flipper serial capture
+MAC: AA:BB:CC:DD:EE:01, Name: FitBand-42, RSSI: -45
+MAC: AA:BB:CC:DD:EE:02, Name: , RSSI: -72
+MAC: 11:22:33:44:55:66, Name: AirTag-Found, RSSI: -38
+MAC: DE:AD:BE:EF:00:01, Name: SmartPlug-Kitchen, RSSI: -60
